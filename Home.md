@@ -6,3 +6,5 @@ Feel free to create an issue for any problems you may be having, or a pull reque
 
 ### Known Issues
 Take a look at our known issues [page](https://github.com/telepin/cordova-seed/wiki/Known-Issues) for any problems you may be having with your setup.
+
+**Note:** you will not be able to serve production builds on web since the base on production is configured for Cordova.
